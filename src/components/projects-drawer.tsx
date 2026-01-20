@@ -49,7 +49,7 @@ export function ProjectsDrawer({ isOpen, onOpenChange }: ProjectsDrawerProps) {
             <div className="p-6 md:p-8">
               {projects.length > 0 ? (
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                  {projects.map((project, index) => (
+                  {projects.map((project) => (
                     <Card key={project.id} className="overflow-hidden hover:shadow-xl hover:shadow-accent/10 transition-shadow duration-300 group flex flex-col">
                       <CardHeader className="p-0">
                         <div className="overflow-hidden">
@@ -64,7 +64,7 @@ export function ProjectsDrawer({ isOpen, onOpenChange }: ProjectsDrawerProps) {
                         </div>
                       </CardHeader>
                       <CardContent className="p-6 flex flex-col flex-1">
-                        <CardTitle>Project {index + 1}</CardTitle>
+                        <CardTitle>{project.name}</CardTitle>
                         <CardDescription className="mt-2 flex-1">{project.description}</CardDescription>
                         <div className="mt-4 flex flex-wrap gap-2">
                           <Button variant="outline" size="sm" asChild>
