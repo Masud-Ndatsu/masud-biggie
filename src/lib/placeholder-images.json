@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1",
+      "description": "An e-commerce platform with a focus on user experience and performance.",
+      "imageUrl": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3ZWIlMjBkZXNpZ258ZW58MHx8fHwxNzY4Nzk4OTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web design"
+    },
+    {
+      "id": "project-2",
+      "description": "A mobile app for tracking fitness goals and connecting with trainers.",
+      "imageUrl": "https://images.unsplash.com/photo-1551650975-87deedd944c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY4ODI5MTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3",
+      "description": "A data visualization dashboard for analyzing market trends.",
+      "imageUrl": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYXRhJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2ODg2NzkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data dashboard"
+    },
+    {
+      "id": "project-4",
+      "description": "A personal blog and content management system built from scratch.",
+      "imageUrl": "https://images.unsplash.com/photo-1560472355-109703aa3edc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3ZWJzaXRlJTIwYmxvZ3xlbnwwfHx8fDE3Njg4NzY1MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website blog"
+    },
+    {
+      "id": "project-5",
+      "description": "An interactive landing page for a creative agency.",
+      "imageUrl": "https://images.unsplash.com/photo-1584824486516-0555a07fc511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYW5kaW5nJTIwcGFnZXxlbnwwfHx8fDE3Njg4NjQ5OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "landing page"
+    },
+    {
+      "id": "project-6",
+      "description": "A real-time chat application using modern web technologies.",
+      "imageUrl": "https://images.unsplash.com/photo-1633354998322-415842c7ee11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGF0JTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzY4ODI0OTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chat application"
+    },
+    {
+      "id": "project-7",
+      "description": "A collaborative project management tool for small teams.",
+      "imageUrl": "https://images.unsplash.com/photo-1542626991-cbc4e32524cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9qZWN0JTIwbWFuYWdlbWVudHxlbnwwfHx8fDE3Njg3OTMxNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "project management"
+    },
+    {
+      "id": "project-8",
+      "description": "An online learning platform with video courses and quizzes.",
+      "imageUrl": "https://images.unsplash.com/photo-1588702547954-4800ead296ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvbmxpbmUlMjBjb3Vyc2V8ZW58MHx8fHwxNzY4ODM4MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online course"
+    }
+  ]
 }
