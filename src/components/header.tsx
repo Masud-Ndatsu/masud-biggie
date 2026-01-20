@@ -3,9 +3,10 @@ import { Button } from '@/components/ui/button';
 
 type HeaderProps = {
   onProjectsClick: () => void;
+  onAboutClick: () => void;
 };
 
-export function Header({ onProjectsClick }: HeaderProps) {
+export function Header({ onProjectsClick, onAboutClick }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-14 max-w-7xl items-center justify-between px-4">
@@ -18,7 +19,9 @@ export function Header({ onProjectsClick }: HeaderProps) {
           <Button variant="ghost" onClick={onProjectsClick}>
             Projects
           </Button>
-          <Button variant="ghost">About Me</Button>
+          <Button variant="ghost" onClick={onAboutClick}>
+            About Me
+          </Button>
         </nav>
       </div>
     </header>
