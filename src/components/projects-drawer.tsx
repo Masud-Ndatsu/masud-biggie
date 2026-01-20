@@ -31,7 +31,7 @@ export function ProjectsDrawer({ isOpen, onOpenChange }: ProjectsDrawerProps) {
     <Sheet open={isOpen} onOpenChange={onOpenChange}>
       <SheetContent side="right" className="w-full sm:max-w-none h-dvh p-0 border-l-0">
         <ScrollArea className="h-full w-full bg-background">
-          <div className="container mx-auto">
+          <div className="container mx-auto max-w-7xl">
             <SheetHeader className="p-6 sticky top-0 bg-background/95 backdrop-blur-sm z-10 flex flex-row justify-between items-center border-b">
               <div>
                 <SheetTitle className="text-2xl">My Projects</SheetTitle>

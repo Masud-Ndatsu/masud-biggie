@@ -7,7 +7,7 @@ type HeroProps = {
 
 export function Hero({ onProjectsClick }: HeroProps) {
   return (
-    <section className="container flex flex-col items-center justify-center text-center py-24 sm:py-32 md:py-48">
+    <section className="container max-w-7xl flex flex-col items-center justify-center text-center py-24 sm:py-32 md:py-48">
       <div className="flex flex-col items-center space-y-4">
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-3d">
           <Typewriter text="Jane Doe" />

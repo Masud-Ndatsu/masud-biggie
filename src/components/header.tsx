@@ -9,7 +9,7 @@ type HeaderProps = {
 export function Header({ onProjectsClick }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 max-w-screen-2xl items-center">
+      <div className="container flex h-14 max-w-7xl items-center">
         <Link href="/" className="flex items-center gap-2 mr-6" title="PortfolioFlow Home">
           <Code2 className="h-6 w-6 text-accent" />
           <span className="font-bold hidden sm:inline-block">PortfolioFlow</span>
