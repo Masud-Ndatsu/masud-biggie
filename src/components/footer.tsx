@@ -4,8 +4,8 @@ import Link from 'next/link';
 export function Footer() {
   return (
     <footer className="border-t border-border/40">
-      <div className="container max-w-7xl py-8 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p className="text-sm text-muted-foreground text-center md:text-left">
+      <div className="container mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-8 md:flex-row">
+        <p className="text-center text-sm text-muted-foreground md:text-left">
           © {new Date().getFullYear()} PortfolioFlow. All rights reserved.
         </p>
         <div className="flex gap-4">
