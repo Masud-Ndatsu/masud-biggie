@@ -10,7 +10,7 @@ export function Hero({ onProjectsClick }: HeroProps) {
     <section className="container max-w-7xl flex flex-col items-center text-center">
       <div className="flex flex-col items-center space-y-4">
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-3d">
-          <Typewriter text="Jane Doe" />
+          <Typewriter text="Mas'ud Ndatsu" />
         </h1>
         <p className="max-w-[700px] text-muted-foreground md:text-xl">
           A passionate developer building beautiful and functional web experiences.
