@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { X } from "lucide-react";
+import Link from "next/link";
+import { ExternalLink, Github, X } from "lucide-react";
 
 import {
   Sheet,
@@ -18,6 +19,7 @@ import {
 } from "@/components/ui/card";
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ScrollArea } from "@/components/ui/scroll-area";
+import { Button } from "@/components/ui/button";
 
 type ProjectsDrawerProps = {
   isOpen: boolean;
@@ -48,7 +50,7 @@ export function ProjectsDrawer({ isOpen, onOpenChange }: ProjectsDrawerProps) {
               {projects.length > 0 ? (
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                   {projects.map((project, index) => (
-                    <Card key={project.id} className="overflow-hidden hover:shadow-xl hover:shadow-accent/10 transition-shadow duration-300 group">
+                    <Card key={project.id} className="overflow-hidden hover:shadow-xl hover:shadow-accent/10 transition-shadow duration-300 group flex flex-col">
                       <CardHeader className="p-0">
                         <div className="overflow-hidden">
                           <Image
@@ -61,9 +63,23 @@ export function ProjectsDrawer({ isOpen, onOpenChange }: ProjectsDrawerProps) {
                           />
                         </div>
                       </CardHeader>
-                      <CardContent className="p-6">
+                      <CardContent className="p-6 flex flex-col flex-1">
                         <CardTitle>Project {index + 1}</CardTitle>
-                        <CardDescription className="mt-2">{project.description}</CardDescription>
+                        <CardDescription className="mt-2 flex-1">{project.description}</CardDescription>
+                        <div className="mt-4 flex flex-wrap gap-2">
+                          <Button variant="outline" size="sm" asChild>
+                            <Link href={project.liveLink} target="_blank" rel="noopener noreferrer">
+                              <ExternalLink />
+                              Live Demo
+                            </Link>
+                          </Button>
+                          <Button variant="outline" size="sm" asChild>
+                            <Link href={project.codeLink} target="_blank" rel="noopener noreferrer">
+                              <Github />
+                              Code
+                            </Link>
+                          </Button>
+                        </div>
                       </CardContent>
                     </Card>
                   ))}
